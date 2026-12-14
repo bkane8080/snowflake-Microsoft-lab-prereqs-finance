@@ -1,0 +1,7 @@
+{
+  "DemoOperatingSpend": "dbo/DemoOperatingSpend/metadata/<OBSERVED>.metadata.json",
+  "DimSpendMonth": "dbo/DimSpendMonth/metadata/<OBSERVED>.metadata.json",
+  "DimSpendLocation": "dbo/DimSpendLocation/metadata/<OBSERVED>.metadata.json",
+  "DimSpendCategory": "dbo/DimSpendCategory/metadata/<OBSERVED>.metadata.json",
+  "DimSpendCurrency": "dbo/DimSpendCurrency/metadata/<OBSERVED>.metadata.json"
+}

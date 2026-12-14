@@ -1,0 +1,136 @@
+{
+  "group": "wks_finance_group_01",
+  "database": "CROSSLAB_FINANCE_G01",
+  "warehouse": "CROSSLAB_FINANCE_G01_WH",
+  "warehouse_mode": "dedicated",
+  "deployment": "not executed",
+  "business_question": "Which location overspent most in Q3 2026, and which category should Finance review first?",
+  "expected": {
+    "location": "LO04",
+    "category": "Energy & Utilities",
+    "overspend": "40369.14",
+    "category_gap": "26048.51"
+  },
+  "workspace_id": "f6277b8e-f922-4e27-8352-65665b1657a9",
+  "lakehouse_id": "edf316ca-f693-4220-b504-4dfe7a2a02a3",
+  "fabric_agent_id": "3c78bc17-6252-4acf-9848-780b7980d050",
+  "fabric_mcp": "https://api.fabric.microsoft.com/v1/mcp/workspaces/f6277b8e-f922-4e27-8352-65665b1657a9/dataagents/3c78bc17-6252-4acf-9848-780b7980d050/agent",
+  "fabric_scope": "https://api.fabric.microsoft.com/.default",
+  "fabric_table": "dbo.DemoOperatingSpend",
+  "snowflake_tool": "crosslab-finance-native",
+  "snowflake_mcp_path": "/api/v2/databases/CROSSLAB_FINANCE_G01/schemas/KIT/mcp-servers/NATIVE_MCP",
+  "tables": {
+    "DemoOperatingSpend": {
+      "rows": 864,
+      "keys": [
+        "MonthStart",
+        "LocationId",
+        "SpendCategory",
+        "CurrencyCode"
+      ],
+      "fields": [
+        [
+          "MonthStart",
+          "date"
+        ],
+        [
+          "LocationId",
+          "string"
+        ],
+        [
+          "SpendCategory",
+          "string"
+        ],
+        [
+          "CurrencyCode",
+          "string"
+        ],
+        [
+          "BudgetAmount",
+          "decimal(18,2)"
+        ],
+        [
+          "ActualAmount",
+          "decimal(18,2)"
+        ]
+      ],
+      "sha256": "e693d06536646cfae41bb45ce733b1d06c252d46f32c62487a62dba4ca0b2f28"
+    },
+    "DimSpendMonth": {
+      "rows": 24,
+      "keys": [
+        "MonthStart"
+      ],
+      "fields": [
+        [
+          "MonthStart",
+          "date"
+        ],
+        [
+          "YearMonth",
+          "string"
+        ],
+        [
+          "CalendarYear",
+          "int"
+        ],
+        [
+          "CalendarQuarter",
+          "int"
+        ],
+        [
+          "MonthNumber",
+          "int"
+        ]
+      ],
+      "sha256": "c3ec5be2bd795d60148942799ff863bfc52a2965e539e0d3d11be6b75bfa7ee6"
+    },
+    "DimSpendLocation": {
+      "rows": 6,
+      "keys": [
+        "LocationId"
+      ],
+      "fields": [
+        [
+          "LocationId",
+          "string"
+        ],
+        [
+          "LocationName",
+          "string"
+        ]
+      ],
+      "sha256": "60d3cfd04cc67e21f84aa95d8094524b21d862a387887a01ed15d0bdabfd581a"
+    },
+    "DimSpendCategory": {
+      "rows": 6,
+      "keys": [
+        "SpendCategory"
+      ],
+      "fields": [
+        [
+          "SpendCategory",
+          "string"
+        ]
+      ],
+      "sha256": "c12afcc702122869f524eca9420eeb5bd4acd537c77750ae8498bb70a681638b"
+    },
+    "DimSpendCurrency": {
+      "rows": 1,
+      "keys": [
+        "CurrencyCode"
+      ],
+      "fields": [
+        [
+          "CurrencyCode",
+          "string"
+        ],
+        [
+          "CurrencyName",
+          "string"
+        ]
+      ],
+      "sha256": "01747dab2f86d88b9716f81c97901a1b0933f4a021afd41a06b61ac276aa4a38"
+    }
+  }
+}

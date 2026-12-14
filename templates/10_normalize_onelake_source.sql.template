@@ -1,0 +1,6 @@
+-- Confirm source column casing from DESCRIBE before running.
+CREATE VIEW CROSSLAB_FINANCE_G01.FABRIC_RO.DemoOperatingSpend AS SELECT "MonthStart" AS MonthStart, "LocationId" AS LocationId, "SpendCategory" AS SpendCategory, "CurrencyCode" AS CurrencyCode, "BudgetAmount" AS BudgetAmount, "ActualAmount" AS ActualAmount FROM CROSSLAB_FINANCE_G01.FABRIC_RO.ICE_DemoOperatingSpend;
+CREATE VIEW CROSSLAB_FINANCE_G01.FABRIC_RO.DimSpendMonth AS SELECT "MonthStart" AS MonthStart, "YearMonth" AS YearMonth, "CalendarYear" AS CalendarYear, "CalendarQuarter" AS CalendarQuarter, "MonthNumber" AS MonthNumber FROM CROSSLAB_FINANCE_G01.FABRIC_RO.ICE_DimSpendMonth;
+CREATE VIEW CROSSLAB_FINANCE_G01.FABRIC_RO.DimSpendLocation AS SELECT "LocationId" AS LocationId, "LocationName" AS LocationName FROM CROSSLAB_FINANCE_G01.FABRIC_RO.ICE_DimSpendLocation;
+CREATE VIEW CROSSLAB_FINANCE_G01.FABRIC_RO.DimSpendCategory AS SELECT "SpendCategory" AS SpendCategory FROM CROSSLAB_FINANCE_G01.FABRIC_RO.ICE_DimSpendCategory;
+CREATE VIEW CROSSLAB_FINANCE_G01.FABRIC_RO.DimSpendCurrency AS SELECT "CurrencyCode" AS CurrencyCode, "CurrencyName" AS CurrencyName FROM CROSSLAB_FINANCE_G01.FABRIC_RO.ICE_DimSpendCurrency;
